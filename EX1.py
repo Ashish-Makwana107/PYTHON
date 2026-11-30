@@ -1,0 +1,10 @@
+name = input("Enter your Name:")
+age = input("Enter the Age:")
+city = input("Enter the City:")
+clgname = input("Enter the College Name:")
+
+print("\n")
+print("STUDENT NAME IS -> ",name)
+print("STUDENT AGE IS -> ",age)
+print("STUDENT CITY IS -> ",city)
+print("STUDENT COLLEGE NAME IS -> ",clgname)
